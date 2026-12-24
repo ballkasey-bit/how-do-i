@@ -1,5 +1,9 @@
 // Small typo-tolerant search over titles, channel names and channel skill words.
-const STOP = new Set('a an the to of for in on and or how do does i you your my me is it can with make learn want what from at'.split(' '));
+const STOP = new Set('a an the to of for in on and or how do does i you your my me is it can with make learn want what from at about work works get some this that be are use using good better best'.split(' '));
+// Helpful but not required: "bake cookies" should find a cookie recipe that never says bake.
+const SOFT = new Set('bake cook play build fix train grow fold solve win set start care take read sing do teach code put'.split(' '));
+const TEACHES = /\b(how to|tutorial|beginners?|easy|step[- ]by[- ]step|lessons?|for kids|guide|basics|learn|explained|recipe|all about|what (is|are))\b/i;
+const CHATTER = /\b(attempting|challenge|versus|vs|reviews?|live|podcast|reacts?|vlog|q&a|giveaway|unboxing|trailer|announcement|interview|members)\b/i;
 const SAME = { cube: ['rubiks'], rubix: ['rubiks'], rubik: ['rubiks'], bicycle: ['bike'], bike: ['bicycle'], fix: ['repair'], repair: ['fix'],
   colouring: ['coloring'], colour: ['color'], cookie: ['cookies'], sketch: ['draw'], draw: ['sketch'], car: ['auto'], sew: ['sewing'], code: ['coding', 'programming'], coding: ['programming'] };
 export const stem = w => {
@@ -8,7 +12,7 @@ export const stem = w => {
   if (w.length > 3 && w.endsWith('s') && !w.endsWith('ss')) return w.slice(0, -1);
   return w;
 };
-export const words = t => t.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f'’]/g, '').match(/[\p{L}\p{N}]+/gu) || [];
+export const words = t => t.toLowerCase().normalize('NFKD').replace(/\byo[- ]yo/g, 'yoyo').replace(/\bpop[- ]up/g, 'popup').replace(/[\u0300-\u036f'’]/g, '').match(/[\p{L}\p{N}]+/gu) || [];
 const drop = w => w.length > 4 && w.endsWith('e') ? w.slice(0, -1) : w; // bake / baking
 const key = w => drop(stem(w));
 
@@ -29,32 +33,39 @@ export function near(a, b, max) { // edit distance with swaps, stops early
 }
 
 export function makeIndex(lib) {
-  const title = new Map(), chan = new Map();
-  const add = (m, w, i) => { let s = m.get(w); if (!s) m.set(w, s = new Set()); s.add(i); };
-  lib.videos.forEach((v, i) => { for (const w of words(v[1])) add(title, key(w), i); });
+  const title = new Map(), chan = new Map(), byChan = lib.channels.map(() => []);
+  const add = (m, w, i) => { let x = m.get(w); if (!x) m.set(w, x = new Set()); x.add(i); };
+  const tone = lib.videos.map((v, i) => {
+    byChan[v[2]].push(i); for (const w of words(v[1])) add(title, key(w), i);
+    return (TEACHES.test(v[1]) ? 1.3 : 1) * (CHATTER.test(v[1]) ? .7 : 1);
+  });
   lib.channels.forEach((c, i) => { for (const w of words([c.n, c.s, ...c.k].join(' '))) add(chan, key(w), i); });
-  const vocab = [...new Set([...title.keys(), ...chan.keys()])];
+  const vocab = [...new Set([...title.keys(), ...chan.keys()])], N = lib.videos.length;
+  const rare = n => Math.log(1 + N / (1 + n)); // unusual words say more about what they want
 
-  return function search(q, limit = 60) {
+  return function search(q, limit = 60, every = false) {
     const terms = [...new Set(words(q))].filter(w => !STOP.has(w));
     if (!terms.length) return [];
+    const hard = terms.filter(t => !SOFT.has(t)), must = new Set(hard.length ? hard : terms);
     const total = new Map(), hits = new Map();
     for (const t of terms) {
-      const best = new Map(), k = key(t);
+      const best = new Map(), k = key(t), part = must.has(t) ? 1 : .5;
+      const up = (i, s) => { if (s > (best.get(i) || 0)) best.set(i, s); };
       const use = (w, weight) => {
-        for (const i of title.get(w) || []) best.set(i, Math.max(best.get(i) || 0, weight));
-        const cs = chan.get(w);
-        if (cs) lib.videos.forEach((v, i) => { if (cs.has(v[2])) best.set(i, Math.max(best.get(i) || 0, weight * .35)); });
+        const inTitle = title.get(w), cs = chan.get(w);
+        if (inTitle) { const s = weight * rare(inTitle.size); for (const i of inTitle) up(i, s); }
+        if (cs) { let n = 0; for (const c of cs) n += byChan[c].length; const s = weight * .35 * rare(n); for (const c of cs) for (const i of byChan[c]) up(i, s); }
       };
       use(k, 10);
       for (const s of SAME[t] || SAME[stem(t)] || []) use(key(s), 8);
-      if (k.length >= 3) for (const w of vocab) if (w !== k && w.startsWith(k)) use(w, 6);
+      const exact = best.size;
+      if (k.length >= 3) for (const w of vocab) if (w !== k && w.startsWith(k) && w.length <= k.length + (exact ? 3 : 6)) use(w, exact ? 4 : 6);
       if (!best.size && k.length >= 4) for (const w of vocab) if (near(k, w, k.length > 6 ? 2 : 1)) use(w, 4);
-      for (const [i, s] of best) { total.set(i, (total.get(i) || 0) + s); hits.set(i, (hits.get(i) || 0) + 1); }
+      for (const [i, s] of best) { total.set(i, (total.get(i) || 0) + s * part); if (must.has(t)) hits.set(i, (hits.get(i) || 0) + 1); }
     }
-    const need = Math.ceil(terms.length / 2);
-    return [...total].filter(([i]) => hits.get(i) >= need)
-      .map(([i, s]) => [i, s * hits.get(i) / terms.length + Math.log10(lib.videos[i][4] + 1) * .4])
+    const need = every ? must.size : Math.ceil(must.size / 2);
+    return [...total].filter(([i]) => (hits.get(i) || 0) >= need)
+      .map(([i, s]) => [i, s * tone[i] * hits.get(i) / must.size + Math.log10(lib.videos[i][4] + 1)])
       .sort((a, b) => b[1] - a[1]).slice(0, limit).map(([i]) => i);
   };
 }

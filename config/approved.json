@@ -1212,9 +1212,11 @@
   "handle": "@sign-language",
   "subject": "World & words",
   "skills": [
-   "sign language",
    "ASL alphabet",
-   "ASL lessons"
+   "ASL lessons",
+   "asl",
+   "sign language",
+   "signing"
   ],
   "supervision": false
  },

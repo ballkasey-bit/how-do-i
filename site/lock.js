@@ -37,7 +37,7 @@ export function seemsOff(s, t, minutes) {
 }
 export function broken(s) { const id = s.now; s.hidden.push(id); s.asks.unshift({ kind: 'broken', id, t: Date.now() }); delete s.spots[id]; s.now = null; s.last = null; }
 
-// Daily budget: only time spent actually playing counts.
+// Daily budget: only time spent actually playing counts. dailyMinutes 0 means no limit.
 export function addTime(s, t, sec) { if (s.used.day !== day(t)) s.used = { day: day(t), sec: 0 }; s.used.sec += sec; }
-export const left = (s, t, minutes) => Math.max(0, minutes * 60 - (s.used.day === day(t) ? s.used.sec : 0));
+export const left = (s, t, minutes) => !minutes ? Infinity : Math.max(0, minutes * 60 - (s.used.day === day(t) ? s.used.sec : 0));
 export const mustStop = (s, t, length, cfg) => left(s, t, cfg.dailyMinutes) <= 0 && length - (s.spots[s.now]?.far || 0) > cfg.graceMinutes * 60;

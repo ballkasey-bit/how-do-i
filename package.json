@@ -1,2 +1,2 @@
 { "name": "how-do-i", "private": true, "type": "module",
-  "scripts": { "build": "node scripts/build-library.mjs", "test": "node --test test/library.test.mjs test/lock.test.mjs" } }
+  "scripts": { "build": "node scripts/build-library.mjs", "test": "node --test test/library.test.mjs test/lock.test.mjs test/ideas.test.mjs" } }

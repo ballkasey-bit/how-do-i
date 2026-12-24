@@ -1,6 +1,7 @@
 import { makeIndex } from './search.js';
 import * as L from './lock.js';
 import { mount } from './player.js';
+import { ideasFor } from './ideas.js';
 
 const app = document.getElementById('app'), say = t => { document.getElementById('say').textContent = t; };
 const KEY = 'how-do-i';
@@ -43,15 +44,15 @@ function box(q, small) {
   return el('form', { className: 'ask' + (small ? ' small' : ''), role: 'search', onsubmit: e => { e.preventDefault(); if (input.value.trim()) results(input.value.trim()); else input.focus(); } },
     el('label', { htmlFor: 'q' }, 'How do I…'), el('div', { className: 'box' }, input, el('button', { className: 'go' }, 'Find it')));
 }
-const IDEAS = ['solve a Rubik’s cube', 'draw a horse', 'bake cookies', 'fix a flat bike tire', 'do a card trick', 'make a game in Scratch'];
 function home() {
   if (S.now) return watch(S.now);
   if (!lib.videos.length) return show(el('div', { className: 'end' }, el('h1', {}, 'Almost ready'), el('p', {}, 'The video library hasn’t been filled yet. Ask a grown-up to finish setup.')));
-  const ideas = IDEAS.filter(i => search(i, 1).length);
-  show(nav(), breakNote(home), box('', false), el('div', { className: 'try' }, ideas.map(i => el('button', { onclick: () => results(i) }, i))), budget());
+  const ideas = ideasFor(new Date(), i => search(i, 3, true).length === 3);
+  show(nav(), breakNote(home), box('', false), el('div', { className: 'try' }, ideas.map(i => el('button', { onclick: () => results(i) }, i))), budget() || '');
 }
 const timeLeft = () => L.left(S, Date.now(), cfg.dailyMinutes);
 function budget() {
+  if (!cfg.dailyMinutes) return null;
   const m = Math.ceil(timeLeft() / 60);
   return el('p', { className: 'meta' }, m ? `${m} min of video left today. Pausing doesn’t use it up.` : 'That’s all the video time for today. You can still search and save for tomorrow.');
 }

@@ -53,3 +53,9 @@ test('search is fast at full size', () => {
   const s = makeIndex(big), t = performance.now(); s('how to draw a hores'); const ms = performance.now() - t;
   console.log('40k search ms', Math.round(ms)); assert.ok(ms < 1500);
 });
+test('lessons beat chatter, filler words do not steer, yo-yo is one word', () => {
+  const L2 = { channels: [{ n: 'Cubes', s: 'Puzzles', k: ['cube'] }, { n: 'Space', s: 'Science', k: ['rockets'] }, { n: 'Yo', s: 'Puzzles', k: ['yoyo'] }],
+    videos: [['stunt', "Attempting to Solve a Rubik's Cube Blindfolded", 0, 600, 9e6], ['lesson', "How to Solve a Rubik's Cube for Beginners", 0, 600, 1e5], ['r', 'How a Rocket Engine Works', 1, 600, 10], ['w', 'Work it: how to work at work', 1, 600, 9e6], ['y', 'Easy Yoyo Trick', 2, 600, 10], ['c', 'Card Trick', 0, 600, 9e6]] };
+  const f = q => makeIndex(L2)(q).map(i => L2.videos[i][0]);
+  assert.equal(f('solve a rubiks cube')[0], 'lesson'); assert.equal(f('how do rockets work')[0], 'r'); assert.equal(f('do a yo-yo trick')[0], 'y');
+});

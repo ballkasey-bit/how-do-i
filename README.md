@@ -3,9 +3,8 @@
 A search-only video library for kids. It plays YouTube videos from approved channels, with no feed, comments, Shorts or links out.
 
 ## Rules built in
-- Pick one, stick with it: pause and rewind are fine, skipping ahead is not. Stopping early means a 10-minute wait before a different video.
-- 60 minutes of playing time a day, per device. Paused time is free.
-- Change either number in `site/data/settings.json`.
+- Pick one, stick with it: pause and rewind are fine, skipping ahead is not. Stopping early means a 3-minute wait before a different video (`breakMinutes` in `site/data/settings.json`).
+- No daily limit. To add one, set `dailyMinutes` in the same file; 0 means off.
 
 ## Set up once
 1. Put this folder in a new repository on a **personal** GitHub account. The free plan needs the repository to be public for Pages, so keep names out of it.

@@ -26,3 +26,4 @@ test('daily budget runs out, allows a short finish, and resets tomorrow', () => 
   assert.equal(L.left(s, T + 24 * 60 * MIN, 60), 3600); assert.equal(s.now, 'a');
 });
 test('a video that never played is free to leave', () => { const s = L.fresh(); L.start(s, 'a', T); L.quit(s, T, 10); assert.ok(L.canStart(s, 'b', T)); });
+test('a daily limit of 0 means no limit', () => { const s = L.fresh(); L.start(s, 'a', T); L.addTime(s, T, 99999); assert.equal(L.left(s, T, 0), Infinity); assert.ok(!L.mustStop(s, T, 5000, { dailyMinutes: 0, graceMinutes: 5 })); });
