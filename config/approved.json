@@ -1,0 +1,1527 @@
+[
+ {
+  "name": "Ben Eater",
+  "handle": "@BenEater",
+  "subject": "Make & fix",
+  "skills": [
+   "breadboard",
+   "build a computer",
+   "circuits",
+   "555 timer",
+   "how computers work"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Brick Experiment Channel",
+  "handle": "@brickexperimentchannel",
+  "subject": "Make & fix",
+  "skills": [
+   "lego technic",
+   "lego gears",
+   "lego motor",
+   "lego car climb",
+   "lego experiments"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "ChrisFix",
+  "handle": "@chrisfix",
+  "subject": "Make & fix",
+  "skills": [
+   "change oil",
+   "change a tire",
+   "clean a car",
+   "fix a car",
+   "jump start"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "Engineering Explained",
+  "handle": "@engineeringexplained",
+  "subject": "Make & fix",
+  "skills": [
+   "how engines work",
+   "turbo",
+   "transmission",
+   "how cars work",
+   "physics of cars"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "FIRST CLASS AMATEUR",
+  "handle": "@First_Class_Amateur",
+  "subject": "Make & fix",
+  "skills": [
+   "knots",
+   "bowline",
+   "camping knots",
+   "rope",
+   "tie a hitch"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "I Like To Make Stuff",
+  "handle": "@Iliketomakestuff",
+  "subject": "Make & fix",
+  "skills": [
+   "woodworking",
+   "3d printing",
+   "electronics projects",
+   "how to use tools",
+   "build a prop"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "James Bruton",
+  "handle": "@jamesbruton",
+  "subject": "Make & fix",
+  "skills": [
+   "robots",
+   "3D printing",
+   "droids",
+   "robot dog"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "Kids Invent Stuff",
+  "handle": "@kidsinventstuff",
+  "subject": "Make & fix",
+  "skills": [
+   "inventions",
+   "robot",
+   "rube goldberg",
+   "build a gadget",
+   "design",
+   "build a robot",
+   "engineering",
+   "maker"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "OSMEtv",
+  "handle": "@OSMEtv",
+  "subject": "Make & fix",
+  "skills": [
+   "start a fire",
+   "map and compass",
+   "first aid",
+   "dutch oven cooking",
+   "camping"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "Park Tool",
+  "handle": "@parktool",
+  "subject": "Make & fix",
+  "skills": [
+   "fix a flat tire",
+   "bike chain",
+   "adjust bike brakes",
+   "bike gears",
+   "bike maintenance"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "Paul McWhorter",
+  "handle": "@paulmcwhorter",
+  "subject": "Make & fix",
+  "skills": [
+   "arduino",
+   "coding robots",
+   "raspberry pi",
+   "python",
+   "LED blink",
+   "Arduino",
+   "Raspberry Pi",
+   "Python",
+   "electronics lessons"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Paul Sellers",
+  "handle": "@paul.sellers",
+  "subject": "Make & fix",
+  "skills": [
+   "dovetail",
+   "mortise and tenon",
+   "hand plane",
+   "sharpen chisel",
+   "woodworking joints"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "Practical Engineering",
+  "handle": "@practicalengineeringchannel",
+  "subject": "Make & fix",
+  "skills": [
+   "bridges",
+   "dams",
+   "how roads work",
+   "engineering models",
+   "water pipes",
+   "water",
+   "roads",
+   "infrastructure"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "RJ The Bike Guy",
+  "handle": "@RJTheBikeGuy",
+  "subject": "Make & fix",
+  "skills": [
+   "fix a bike",
+   "restore old bike",
+   "remove rust",
+   "bike wheel",
+   "freewheel"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "Science Buddies",
+  "handle": "@Science.Buddies",
+  "subject": "Make & fix",
+  "skills": [
+   "balloon car",
+   "electromagnet",
+   "paddle boat",
+   "science fair project",
+   "robot"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "seejanedrill",
+  "handle": "@seejanedrill",
+  "subject": "Make & fix",
+  "skills": [
+   "fix a lamp",
+   "use a drill",
+   "hang a door",
+   "repairs",
+   "air compressor"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "Steve Ramsey - Woodworking for Mere Mortals",
+  "handle": "@steveramsey",
+  "subject": "Make & fix",
+  "skills": [
+   "woodworking",
+   "build a table",
+   "easy wood projects",
+   "saw",
+   "drill"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "This Old House",
+  "handle": "@thisoldhouse",
+  "subject": "Make & fix",
+  "skills": [
+   "fix a leaky faucet",
+   "patch drywall",
+   "sharpen pocket knife",
+   "plumbing",
+   "paint a room"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "AlanBeckerTutorials",
+  "handle": "@AlanBeckerTutorials",
+  "subject": "Draw & craft",
+  "skills": [
+   "12 principles of animation",
+   "how to animate",
+   "stick figure animation",
+   "animation for beginners"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Art for Kids Hub",
+  "handle": "@artforkidshub",
+  "subject": "Draw & craft",
+  "skills": [
+   "how to draw",
+   "easy drawing for kids",
+   "draw animals",
+   "draw cartoons",
+   "clay sculpting",
+   "folding surprise"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Bella Coco",
+  "handle": "@bellacococrochet",
+  "subject": "Draw & craft",
+  "skills": [
+   "how to crochet",
+   "granny square",
+   "crochet for beginners",
+   "left handed crochet"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Bob Ross",
+  "handle": "@bobross_thejoyofpainting",
+  "subject": "Draw & craft",
+  "skills": [
+   "bob ross",
+   "how to paint trees",
+   "paint mountains",
+   "landscape painting"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "Cartooning Club How to Draw",
+  "handle": "@cartooningclub",
+  "subject": "Draw & craft",
+  "skills": [
+   "how to draw cartoons",
+   "step by step drawing",
+   "draw characters",
+   "easy drawing"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Circle Line Art School",
+  "handle": "@Circlelineartschool",
+  "subject": "Draw & craft",
+  "skills": [
+   "perspective drawing",
+   "draw a room",
+   "draw buildings",
+   "optical illusion drawing"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "COOPH",
+  "handle": "@TheCooph",
+  "subject": "Draw & craft",
+  "skills": [
+   "photo tricks",
+   "phone photography",
+   "photo ideas at home",
+   "composition"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "Creative Rachy",
+  "handle": "@creativerachy",
+  "subject": "Draw & craft",
+  "skills": [
+   "polymer clay",
+   "clay charms",
+   "miniature food",
+   "cute clay"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "Draw So Cute",
+  "handle": "@DrawSoCute",
+  "subject": "Draw & craft",
+  "skills": [
+   "draw cute",
+   "kawaii drawing",
+   "how to draw food",
+   "draw animals"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Draw Stuff Real Easy",
+  "handle": "@drawstuffrealeasy",
+  "subject": "Draw & craft",
+  "skills": [
+   "easy drawing",
+   "how to draw",
+   "sketching",
+   "draw animals"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Foldable Flight",
+  "handle": "@foldableflight",
+  "subject": "Draw & craft",
+  "skills": [
+   "paper airplane",
+   "how to make a jet",
+   "glider",
+   "fold plane",
+   "paper plane that flies far"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "HappyBerry Crochet",
+  "handle": "@happyberrycrochet",
+  "subject": "Draw & craft",
+  "skills": [
+   "crochet for beginners",
+   "crochet flower",
+   "crochet stitches",
+   "amigurumi basics"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "happyfolding.com - enjoy origami online",
+  "handle": "@Happyfolding",
+  "subject": "Draw & craft",
+  "skills": [
+   "origami tutorial",
+   "modular origami",
+   "origami box",
+   "paper folding"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Kevin Parry",
+  "handle": "@kevinbparry",
+  "subject": "Draw & craft",
+  "skills": [
+   "stop motion",
+   "how to animate",
+   "video magic tricks",
+   "make a movie with a phone"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Let's Make Art",
+  "handle": "@LetsMakeArt",
+  "subject": "Draw & craft",
+  "skills": [
+   "easy watercolor",
+   "watercolor for kids",
+   "paint along",
+   "watercolor flowers"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "makoccino",
+  "handle": "@Makoccino",
+  "subject": "Draw & craft",
+  "skills": [
+   "watercolor painting ideas",
+   "easy painting",
+   "paint along",
+   "ocean painting"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Mark Kistler",
+  "handle": "@MarkKistlerOfficial",
+  "subject": "Draw & craft",
+  "skills": [
+   "draw 3d",
+   "how to draw",
+   "shading",
+   "perspective for kids"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Masha Knots",
+  "handle": "@MashaKnots",
+  "subject": "Draw & craft",
+  "skills": [
+   "friendship bracelet",
+   "how to make bracelets",
+   "alpha pattern",
+   "knots for beginners"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Origami with Jo Nakashima",
+  "handle": "@jonakashima",
+  "subject": "Draw & craft",
+  "skills": [
+   "origami",
+   "origami dragon",
+   "paper animals",
+   "money origami",
+   "fold paper",
+   "origami animals",
+   "paper folding"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Professor Pincushion",
+  "handle": "@professorpincushion",
+  "subject": "Draw & craft",
+  "skills": [
+   "sewing",
+   "sew a pillow",
+   "pleat",
+   "sewing machine",
+   "sewing patterns"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "Red Ted Art (Maggy Woodley)",
+  "handle": "@redtedart",
+  "subject": "Draw & craft",
+  "skills": [
+   "paper craft",
+   "origami",
+   "pop up card",
+   "bookmark",
+   "cardboard tube"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Sarah Renae Clark",
+  "handle": "@SarahRenaeClark",
+  "subject": "Draw & craft",
+  "skills": [
+   "coloring tutorial",
+   "blend colored pencils",
+   "color skin",
+   "color hair",
+   "markers"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "SewVeryEasy",
+  "handle": "@SewVeryEasy",
+  "subject": "Draw & craft",
+  "skills": [
+   "sewing",
+   "quilting",
+   "buttonhole",
+   "zipper",
+   "sewing machine cover"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "Sheep & Stitch",
+  "handle": "@sheepandstitch",
+  "subject": "Draw & craft",
+  "skills": [
+   "knitting for beginners",
+   "knit a scarf",
+   "cast on",
+   "magic loop"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Tadashi Mori",
+  "handle": "@tadashimori",
+  "subject": "Draw & craft",
+  "skills": [
+   "origami dragon",
+   "advanced origami",
+   "origami bird",
+   "complex origami"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "The Happy Ever Crafter",
+  "handle": "@TheHappyEverCrafter",
+  "subject": "Draw & craft",
+  "skills": [
+   "hand lettering",
+   "block letters",
+   "calligraphy for beginners",
+   "bubble letters"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "theartsherpa",
+  "handle": "@TheArtSherpa",
+  "subject": "Draw & craft",
+  "skills": [
+   "acrylic painting for beginners",
+   "step by step painting",
+   "paint a sunset",
+   "canvas painting"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "TheCraftyGemini",
+  "handle": "@thecraftygemini",
+  "subject": "Draw & craft",
+  "skills": [
+   "sew a bag",
+   "zipper pouch",
+   "quilting",
+   "pencil case",
+   "sewing"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "ThePaperAirplaneGuy",
+  "handle": "@ThePaperAirplaneGuy",
+  "subject": "Draw & craft",
+  "skills": [
+   "paper airplane",
+   "how to make a paper airplane that flies far",
+   "stunt paper plane"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "VeryPink Knits",
+  "handle": "@verypinkknits",
+  "subject": "Draw & craft",
+  "skills": [
+   "how to knit",
+   "cast on",
+   "knit a hat",
+   "fix knitting mistakes"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "America's Test Kitchen Kids",
+  "handle": "@AmericasTestKitchenKids",
+  "subject": "Cook & grow",
+  "skills": [
+   "cooking for kids",
+   "knife skills",
+   "easy recipes",
+   "baking",
+   "kitchen basics"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "Bigger Bolder Baking with Gemma Stafford",
+  "handle": "@biggerbolderbaking",
+  "subject": "Cook & grow",
+  "skills": [
+   "mug cake",
+   "no oven dessert",
+   "ice cream",
+   "bread",
+   "substitutes"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "Charles Dowding",
+  "handle": "@charlesdowding1nodig",
+  "subject": "Cook & grow",
+  "skills": [
+   "no dig",
+   "compost",
+   "sow seeds",
+   "lettuce",
+   "vegetable garden"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "Emma's Goodies",
+  "handle": "@emmasgoodies",
+  "subject": "Cook & grow",
+  "skills": [
+   "quick dessert",
+   "mug cake",
+   "few ingredients",
+   "no bake",
+   "snacks"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "Epic Gardening",
+  "handle": "@epicgardening",
+  "subject": "Cook & grow",
+  "skills": [
+   "container garden",
+   "grow herbs",
+   "seed starting",
+   "houseplants",
+   "grow potatoes"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "GrowVeg",
+  "handle": "@growveg",
+  "subject": "Cook & grow",
+  "skills": [
+   "grow vegetables",
+   "plant seeds",
+   "compost",
+   "garden pests",
+   "grow tomatoes"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "How To Cook That",
+  "handle": "@howtocookthat",
+  "subject": "Cook & grow",
+  "skills": [
+   "chocolate",
+   "decorate a cake",
+   "food science",
+   "fake food hacks",
+   "dessert"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "Joy of Baking",
+  "handle": "@joyofbaking",
+  "subject": "Cook & grow",
+  "skills": [
+   "classic cake",
+   "cookies",
+   "muffins",
+   "scones",
+   "custard"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "King Arthur Baking Company",
+  "handle": "@KingArthurBakingCompany",
+  "subject": "Cook & grow",
+  "skills": [
+   "bread",
+   "pizza dough",
+   "sourdough",
+   "pie",
+   "measure flour"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "Natashas Kitchen",
+  "handle": "@Natashaskitchen",
+  "subject": "Cook & grow",
+  "skills": [
+   "easy dinner",
+   "soup",
+   "pancakes",
+   "cake",
+   "salad"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "Preppy Kitchen",
+  "handle": "@PreppyKitchen",
+  "subject": "Cook & grow",
+  "skills": [
+   "how to bake a cake",
+   "cookies",
+   "frosting",
+   "pancakes",
+   "bread"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "Sally's Baking Recipes",
+  "handle": "@SallysBaking",
+  "subject": "Cook & grow",
+  "skills": [
+   "cupcakes",
+   "cookies",
+   "pie crust",
+   "frosting",
+   "bread"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "Aquarium Co-Op",
+  "handle": "@AquariumCoop",
+  "subject": "Life skills",
+  "skills": [
+   "fish tank setup",
+   "betta",
+   "aquarium plants",
+   "water change",
+   "beginner fish"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "Biz Kid$ (TV Series)",
+  "handle": "@BizKidsTV",
+  "subject": "Life skills",
+  "skills": [
+   "earn money",
+   "start a business",
+   "saving",
+   "budget",
+   "jobs for teens"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "British Red Cross",
+  "handle": "@britishredcross",
+  "subject": "Life skills",
+  "skills": [
+   "first aid",
+   "help someone unconscious",
+   "bleeding",
+   "burns",
+   "broken bone"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Clean My Space",
+  "handle": "@cleanmyspace",
+  "subject": "Life skills",
+  "skills": [
+   "how to clean",
+   "clean bathroom",
+   "fold clothes",
+   "laundry",
+   "remove stains"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "Dad, how do I?",
+  "handle": "@DadhowdoI",
+  "subject": "Life skills",
+  "skills": [
+   "tie a tie",
+   "change a tire",
+   "fix a toilet",
+   "iron a shirt",
+   "use tools"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "Kikopup",
+  "handle": "@kikopup",
+  "subject": "Life skills",
+  "skills": [
+   "dog training",
+   "puppy",
+   "teach dog to sit",
+   "leash walking",
+   "dog tricks"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Learning Strategies Center Cornell",
+  "handle": "@learningstrategiescenterco2164",
+  "subject": "Life skills",
+  "skills": [
+   "take notes",
+   "Cornell notes",
+   "study for a test",
+   "time management",
+   "procrastination"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "McCann Dog Training",
+  "handle": "@mccanndogs",
+  "subject": "Life skills",
+  "skills": [
+   "puppy training",
+   "stop biting",
+   "come when called",
+   "trim dog nails",
+   "crate training"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Mom, how do I?",
+  "handle": "@momhowdoi4105",
+  "subject": "Life skills",
+  "skills": [
+   "do laundry",
+   "sew a button",
+   "clean",
+   "cook",
+   "self care"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "Snake Discovery",
+  "handle": "@snakediscovery",
+  "subject": "Life skills",
+  "skills": [
+   "snake care",
+   "reptile enclosure",
+   "feed a snake",
+   "turtle",
+   "handle a snake"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "Amoeba Sisters",
+  "handle": "@amoebasisters",
+  "subject": "Science & nature",
+  "skills": [
+   "cells",
+   "DNA",
+   "genetics",
+   "biology",
+   "ecosystems"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Be Smart",
+  "handle": "@besmart",
+  "subject": "Science & nature",
+  "skills": [
+   "biology",
+   "space",
+   "nature",
+   "why questions",
+   "evolution"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Branch Education",
+  "handle": "@brancheducation",
+  "subject": "Science & nature",
+  "skills": [
+   "computer chips",
+   "how phones work",
+   "engineering animation",
+   "bluetooth"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Crash Course Kids",
+  "handle": "@crashcoursekids",
+  "subject": "Science & nature",
+  "skills": [
+   "planets",
+   "habitats",
+   "chemistry",
+   "engineering",
+   "earth science"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Deep Look",
+  "handle": "@kqeddeeplook",
+  "subject": "Science & nature",
+  "skills": [
+   "insects",
+   "tiny animals",
+   "macro",
+   "octopus",
+   "life cycles"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Dr. Becky",
+  "handle": "@drbecky",
+  "subject": "Science & nature",
+  "skills": [
+   "black holes",
+   "galaxies",
+   "telescopes",
+   "space news"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Jared Owen",
+  "handle": "@jaredowen",
+  "subject": "Science & nature",
+  "skills": [
+   "how does it work",
+   "3D animation",
+   "engines",
+   "space station",
+   "Titanic"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "MBARI (Monterey Bay Aquarium Research Institute)",
+  "handle": "@MBARIvideo",
+  "subject": "Science & nature",
+  "skills": [
+   "deep sea creatures",
+   "ocean",
+   "jellyfish",
+   "robots underwater"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "MinuteEarth",
+  "handle": "@minuteearth",
+  "subject": "Science & nature",
+  "skills": [
+   "earth science",
+   "animals",
+   "plants",
+   "environment"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Mystery Science",
+  "handle": "@MysterySci",
+  "subject": "Science & nature",
+  "skills": [
+   "why questions",
+   "science experiments",
+   "animals",
+   "weather"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "NASA Space Place",
+  "handle": "@NASASpacePlace",
+  "subject": "Science & nature",
+  "skills": [
+   "planets",
+   "solar system",
+   "sun",
+   "moon",
+   "earth science"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Nat Geo Kids",
+  "handle": "@natgeokids",
+  "subject": "Science & nature",
+  "skills": [
+   "animals",
+   "amazing facts",
+   "science",
+   "travel"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "PBS Eons",
+  "handle": "@eons",
+  "subject": "Science & nature",
+  "skills": [
+   "dinosaurs",
+   "fossils",
+   "prehistoric animals",
+   "evolution",
+   "ice age"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "SciShow Kids",
+  "handle": "@scishowkids",
+  "subject": "Science & nature",
+  "skills": [
+   "science experiments",
+   "animals",
+   "weather",
+   "human body",
+   "why questions"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Steve Mould",
+  "handle": "@stevemould",
+  "subject": "Science & nature",
+  "skills": [
+   "physics",
+   "fluids",
+   "chain fountain",
+   "how does it work",
+   "experiments"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "Brackeys",
+  "handle": "@brackeys",
+  "subject": "Code & math",
+  "skills": [
+   "Godot",
+   "game making",
+   "Unity",
+   "beginner game tutorial"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Khan Academy",
+  "handle": "@khanacademy",
+  "subject": "Code & math",
+  "skills": [
+   "math lessons",
+   "fractions",
+   "algebra",
+   "science",
+   "history",
+   "grammar"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "mathantics",
+  "handle": "@mathantics",
+  "subject": "Code & math",
+  "skills": [
+   "fractions",
+   "multiplication",
+   "long division",
+   "algebra",
+   "geometry"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Numberphile",
+  "handle": "@numberphile",
+  "subject": "Code & math",
+  "skills": [
+   "number puzzles",
+   "prime numbers",
+   "infinity",
+   "math tricks",
+   "maths puzzles",
+   "number tricks",
+   "brain teasers",
+   "game theory"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Sebastian Lague",
+  "handle": "@sebastianlague",
+  "subject": "Code & math",
+  "skills": [
+   "game development",
+   "Unity",
+   "coding adventure",
+   "chess bot",
+   "simulations"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "The Coding Train",
+  "handle": "@thecodingtrain",
+  "subject": "Code & math",
+  "skills": [
+   "p5.js",
+   "JavaScript",
+   "Processing",
+   "coding challenge",
+   "simulations"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Atlas Pro",
+  "handle": "@atlaspro1",
+  "subject": "World & words",
+  "skills": [
+   "maps",
+   "rivers",
+   "biomes",
+   "islands",
+   "geology"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Free School",
+  "handle": "@freeschool",
+  "subject": "World & words",
+  "skills": [
+   "ancient Rome",
+   "Maya",
+   "castles",
+   "famous people",
+   "art history"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Homeschool Pop",
+  "handle": "@homeschoolpop",
+  "subject": "World & words",
+  "skills": [
+   "US history",
+   "world geography",
+   "countries",
+   "continents",
+   "science"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "William Grant Vicars",
+  "handle": "@sign-language",
+  "subject": "World & words",
+  "skills": [
+   "sign language",
+   "ASL alphabet",
+   "ASL lessons"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "52Kards",
+  "handle": "@52kards",
+  "subject": "Puzzles & magic",
+  "skills": [
+   "card tricks",
+   "easy card tricks",
+   "shuffles",
+   "sleight of hand"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Chess Vibes",
+  "handle": "@ChessVibesOfficial",
+  "subject": "Puzzles & magic",
+  "skills": [
+   "chess principles",
+   "openings",
+   "how to improve at chess"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "ChessKid",
+  "handle": "@ChessKidOfficial",
+  "subject": "Puzzles & magic",
+  "skills": [
+   "chess for beginners",
+   "how the pieces move",
+   "checkmate",
+   "openings",
+   "tactics"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Cracking The Cryptic",
+  "handle": "@CrackingTheCryptic",
+  "subject": "Puzzles & magic",
+  "skills": [
+   "sudoku",
+   "how to solve sudoku",
+   "logic puzzles",
+   "crosswords"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Cubeorithms",
+  "handle": "@cubeorithms",
+  "subject": "Puzzles & magic",
+  "skills": [
+   "rubik's cube",
+   "F2L",
+   "OLL",
+   "PLL",
+   "algorithms"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "CubeSkills",
+  "handle": "@CubeSkills",
+  "subject": "Puzzles & magic",
+  "skills": [
+   "speedcubing",
+   "F2L",
+   "OLL",
+   "PLL",
+   "4x4",
+   "5x5",
+   "megaminx"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "J Perm",
+  "handle": "@JPerm",
+  "subject": "Puzzles & magic",
+  "skills": [
+   "rubik's cube",
+   "beginner method",
+   "F2L",
+   "OLL",
+   "PLL",
+   "4x4",
+   "megaminx",
+   "pyraminx",
+   "speedcubing"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "John Bartholomew",
+  "handle": "@johnbartholomewchess",
+  "subject": "Puzzles & magic",
+  "skills": [
+   "chess fundamentals",
+   "beginner mistakes",
+   "openings",
+   "endgames"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Taylor Tries",
+  "handle": "@TaylorTries",
+  "subject": "Puzzles & magic",
+  "skills": [
+   "how to juggle",
+   "3 ball tricks",
+   "juggling practice"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Watch It Played",
+  "handle": "@WatchItPlayed",
+  "subject": "Puzzles & magic",
+  "skills": [
+   "how to play",
+   "board game rules",
+   "card game rules",
+   "strategy games"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "YoTricks",
+  "handle": "@yotricks",
+  "subject": "Puzzles & magic",
+  "skills": [
+   "yoyo tricks",
+   "beginner yoyo",
+   "offstring",
+   "kendama"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Andy Guitar",
+  "handle": "@andycrowley",
+  "subject": "Music",
+  "skills": [
+   "guitar for beginners",
+   "easy guitar songs",
+   "kids guitar"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Bernadette Teaches Music",
+  "handle": "@BernadetteTeachesMusic",
+  "subject": "Music",
+  "skills": [
+   "ukulele lessons",
+   "ukulele for beginners",
+   "ukulele songs",
+   "tuning"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Cherish Tuttle Music",
+  "handle": "@CherishTuttleMusic",
+  "subject": "Music",
+  "skills": [
+   "singing lessons",
+   "vocal warm ups",
+   "breathing",
+   "how to sing"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Drumeo Kids",
+  "handle": "@drumeokids7082",
+  "subject": "Music",
+  "skills": [
+   "drum lessons",
+   "drums for kids",
+   "rhythm"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Hoffman Academy",
+  "handle": "@Hoffmanacademy",
+  "subject": "Music",
+  "skills": [
+   "piano lessons",
+   "piano for beginners",
+   "how to play songs on piano",
+   "music theory"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "JustinGuitar",
+  "handle": "@JustinGuitar",
+  "subject": "Music",
+  "skills": [
+   "guitar lessons",
+   "beginner chords",
+   "strumming",
+   "easy guitar songs",
+   "ukulele"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "pianoTV",
+  "handle": "@PianotvNet",
+  "subject": "Music",
+  "skills": [
+   "piano technique",
+   "reading music",
+   "piano practice"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "7mlc",
+  "handle": "@7mlc",
+  "subject": "Sports & moving",
+  "skills": [
+   "soccer skills",
+   "dribbling",
+   "shooting",
+   "ball control"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Antonelli Baseball",
+  "handle": "@AntonelliBaseball",
+  "subject": "Sports & moving",
+  "skills": [
+   "baseball hitting",
+   "fielding",
+   "throwing",
+   "pitching",
+   "tee drills"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Fit And Fun With Coach Meggin",
+  "handle": "@MyHairycat",
+  "subject": "Sports & moving",
+  "skills": [
+   "how to do a cartwheel",
+   "handstand",
+   "bridge",
+   "stretching"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "ShotMechanics",
+  "handle": "@ShotMechanics",
+  "subject": "Sports & moving",
+  "skills": [
+   "how to shoot a basketball",
+   "dribbling moves",
+   "basketball drills",
+   "footwork"
+  ],
+  "supervision": false
+ },
+ {
+  "name": "Skate IQ",
+  "handle": "@skateiq",
+  "subject": "Sports & moving",
+  "skills": [
+   "how to ollie",
+   "skateboard tricks",
+   "board control"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "Skills N' Talents (swimming)",
+  "handle": "@SkillsNT",
+  "subject": "Sports & moving",
+  "skills": [
+   "how to swim freestyle",
+   "breaststroke",
+   "backstroke",
+   "butterfly",
+   "flip turn"
+  ],
+  "supervision": true
+ },
+ {
+  "name": "Yoga With Adriene",
+  "handle": "@yogawithadriene",
+  "subject": "Sports & moving",
+  "skills": [
+   "yoga for beginners",
+   "stretching",
+   "yoga for kids"
+  ],
+  "supervision": false
+ }
+]
