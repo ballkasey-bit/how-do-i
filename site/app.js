@@ -2,11 +2,12 @@ import { makeIndex } from './search.js';
 import * as L from './lock.js';
 import { mount } from './player.js';
 import { ideasFor } from './ideas.js';
+import * as memory from './memory.js';
 
 const app = document.getElementById('app'), say = t => { document.getElementById('say').textContent = t; };
 const KEY = 'how-do-i';
-let S; try { S = { ...L.fresh(), ...JSON.parse(localStorage.getItem(KEY)) }; } catch { S = L.fresh(); }
-const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} };
+let S = L.fresh(), kept = [], ready = false;
+const save = () => { if (ready) memory.save(S); };
 const get = async p => { const r = await fetch(p); if (!r.ok) throw Error(p); return r.json(); };
 let lastList, lib, cfg, search, player, tick, byId = new Map();
 
@@ -36,7 +37,7 @@ function breakNote(refresh) {
   const left = el('b'), v = S.last && info(S.last);
   const set = () => { const ms = S.breakUntil - Date.now(); if (ms <= 0) { clearInterval(tick); say('You can pick a new video now.'); return refresh(); } left.textContent = `New video in ${clock(Math.ceil(ms / 1000))}`; };
   setTimeout(() => { clearInterval(tick); tick = setInterval(set, 1000); }); set();
-  return el('div', { className: 'break' }, el('div', {}, left, v ? 'Or go back to the one you started.' : 'You can still search and save.'),
+  return el('div', { className: 'break' }, el('div', {}, left, v ? 'Or go back to the one you started.' : 'Look around and choose your next one while you wait.'),
     v && el('button', { onclick: () => watch(v.id) }, 'Go back to it'));
 }
 function box(q, small) {
@@ -81,7 +82,8 @@ function shelf(name, ids, empty) {
 function asks() {
   const text = a => a.kind === 'want' ? `Wants videos about: ${a.q}` : `${a.kind === 'off' ? 'Said this seemed off' : 'Wouldn’t play'}: ${info(a.id)?.title || a.id} (${a.id})`;
   show(nav(), el('h1', {}, 'Ask list'), el('p', { className: 'meta' }, 'Show this to a grown-up.'),
-    S.asks.length ? el('ul', {}, S.asks.map(a => el('li', {}, `${new Date(a.t).toLocaleDateString()}: ${text(a)}`))) : el('p', {}, 'Nothing here yet.'));
+    S.asks.length ? el('ul', {}, S.asks.map(a => el('li', {}, `${new Date(a.t).toLocaleDateString()}: ${text(a)}`))) : el('p', {}, 'Nothing here yet.'),
+    el('p', { className: 'meta' }, `Tablet memory: opened ${S.opens} time${S.opens === 1 ? '' : 's'}, kept by ${kept.join(', ') || 'nothing'}.`));
 }
 function pick(id) {
   if (S.now) return watch(S.now);
@@ -153,7 +155,11 @@ function end(v) {
 addEventListener('pagehide', save);
 addEventListener('storage', e => { if (e.key === KEY && e.newValue) { const was = S.now; S = JSON.parse(e.newValue); if (S.now !== was) home(); } });
 try {
-  [lib, cfg] = await Promise.all([get('data/library.json'), get('data/settings.json')]);
+  let mem;
+  [lib, cfg, mem] = await Promise.all([get('data/library.json'), get('data/settings.json'), memory.load()]);
+  kept = mem.kept; S = { ...L.fresh(), ...mem.state };
+  if (!mem.state && cfg.waitWhenForgotten && memory.forgetful(navigator.userAgent)) S.breakUntil = Date.now() + cfg.breakMinutes * 60000;
+  S.opens = (S.opens || 0) + 1; ready = true; save();
   for (const v of lib.videos) byId.set(v[0], v);
   search = makeIndex(lib); home();
 } catch (e) { console.error(e); show(el('div', { className: 'end' }, el('h1', {}, 'Couldn’t load'), el('button', { className: 'go', onclick: () => location.reload() }, 'Try again'))); }

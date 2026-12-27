@@ -4,6 +4,7 @@ A search-only video library for kids. It plays YouTube videos from approved chan
 
 ## Rules built in
 - Pick one, stick with it: pause and rewind are fine, skipping ahead is not. Stopping early means a 3-minute wait before a different video (`breakMinutes` in `site/data/settings.json`).
+- Closing and reopening doesn't skip the wait. If a tablet wipes the site's memory on exit, each opening starts with the wait; set `waitWhenForgotten` to false to turn that off.
 - No daily limit. To add one, set `dailyMinutes` in the same file; 0 means off.
 
 ## Set up once
