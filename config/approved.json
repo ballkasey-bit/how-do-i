@@ -1269,6 +1269,20 @@
   "supervision": false
  },
  {
+  "name": "CubeHead",
+  "handle": "@CubeHead",
+  "subject": "Puzzles & magic",
+  "skills": [
+   "rubik's cube",
+   "how to solve a 3x3",
+   "beginner method",
+   "speedcubing",
+   "F2L",
+   "finger tricks"
+  ],
+  "supervision": false
+ },
+ {
   "name": "Cubeorithms",
   "handle": "@cubeorithms",
   "subject": "Puzzles & magic",
